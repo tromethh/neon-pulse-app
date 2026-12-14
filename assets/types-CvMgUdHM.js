@@ -1,0 +1,1 @@
+var e=[`aktif`,`konusuyoruz`,`flort`,`arkadas`,`ilk_bulusma`,`sevgili`,`beklemede`,`elendi`,`arsiv`],t=[`planlandi`,`onaylandi`,`tamamlandi`,`ertelendi`,`iptal`];export{e as n,t};
